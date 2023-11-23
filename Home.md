@@ -20,7 +20,7 @@ What is purpose of Angels NFT Collections?
 
 ***
 
-Elrond Angels NFTs & website disclaimer
+Disclaimer
 
 Nothing on this page and website is an offer to sell, or the solicitation of an offer to buy, any NFTs or tokens. Angels NFT is publishing this website solely to receive feedback and comments from the public. Nothing in this website should be treated or read as a guarantee or promise of how Angels NFT’s business, purpose or the NFTs will develop or of the utility or value of the NFTs themselves.
 
