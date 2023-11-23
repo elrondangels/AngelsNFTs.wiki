@@ -1,0 +1,5 @@
+Disclaimer
+
+Nothing on this page and website is an offer to sell, or the solicitation of an offer to buy, any NFTs or tokens. Angels NFT is publishing this website solely to receive feedback and comments from the public. Nothing in this website should be treated or read as a guarantee or promise of how Angels NFT’s business, purpose or the NFTs will develop or of the utility or value of the NFTs themselves.
+
+This website outlines current plans, which could change at its discretion, and the success of which will depend on many factors outside Angels NFT’s control, including market-based factors and factors within the data and cryptocurrency industries, among others. Any statements about future events are based solely on Angels NFT’s analysis of the issues described on elrond-angels.com website. That analysis may prove to be incorrect.
