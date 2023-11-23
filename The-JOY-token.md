@@ -2,6 +2,8 @@ We call it the "$JOY" token to differentiate from the word "joy". We chose this 
 
 It is a reward token and governance token used in the Angels.cx Ecosystem. Based on Community DAO vote, it has been listed on DEXes and can be swap with other currency from MultiversX Blockchain. 
 
+[https://explorer.multiversx.com/tokens/JOY-43bad3](https://explorer.multiversx.com/tokens/JOY-43bad3)
+
 Find all its purposes below.
 
 The $JOY token is to be used in the entire Angels Ecosystem: The Angels, Demons & Heruvims NFTs; Staking of NFTs & token, Marketplace, DAO and all the upcoming projects. 
