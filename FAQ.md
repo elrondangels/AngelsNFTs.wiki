@@ -1,5 +1,6 @@
 
-1. Why does ANGELS have 3 collections? 
+1. Why does ANGELS have 3 collections?
+
 The main account from XOXNO.com, called "ANGELS", has 3 collections: Angels, Demons and Heruvims. 
 
 The Angels NFT collection is: ANGELS-11b373 
