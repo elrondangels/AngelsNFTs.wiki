@@ -12,7 +12,8 @@ The main account, holding them together is: https://xoxno.com/buy/ANGELS
 ***
 
 2. What is the total supply?
-For MultiversX, there are 1007 algorithmically generated NFTs for the Angels NFTs, 66 for Demons NFTs and only 12 NFTs for Heruvims NFTs.
+
+For MultiversX Blockchain, there are 1007 algorithmically generated NFTs for the Angels NFTs, 66 for Demons NFTs and only 12 NFTs for Heruvims NFTs.
 
 ***
 
